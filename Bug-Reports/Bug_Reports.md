@@ -111,12 +111,13 @@
 * **Environment:** Google Chrome (Desktop)
 * **Steps to Reproduce:**
   1. Log in as `standard_user`, add 1 item to cart, and click **Cart** -> **Checkout**.
-  2. Enter spaces only (`"   "`) or special symbols/numbers (`"@#$123"`) in **First Name**, **Last Name**, and letters (`"ABCDE"`) in **Zip/Postal Code**.
+  2. Enter spaces only (`"   "`) or special symbols/numbers (`"@123#"`) in **First Name**, **Last Name**, and letters (`"ABCDE"`) in **Zip/Postal Code**.
   3. Click **Continue**.
 * **Expected Result:** Validation rejects whitespace-only inputs and non-alphabetic/invalid name and postal formats with clear error messages.
 * **Actual Result:** The system accepts spaces, symbols, and invalid formats and proceeds directly to `/checkout-step-two.html`.
 * **Screenshot:**
   ![BUG-006 Screenshot](./screenshots/BUG-006.png)
+---
   ![BUG-006 Screenshot](./screenshots/BUG-006.1.png)
 
 ---
