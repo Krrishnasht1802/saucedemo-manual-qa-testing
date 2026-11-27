@@ -8,10 +8,10 @@ End-to-end manual quality assurance testing project for the **[SauceDemo (Swag L
 
 | Deliverable | File | Description |
 |---|---|---|
-| **1. Test Plan** | [Test_Plan.md](./01-Test-Plan/Test_Plan.md) | Scope, out-of-scope rationale, test strategy, environments, entry/exit criteria, and risks |
-| **2. Test Cases (36)** | [SauceDemo_Test_Cases.csv](./02-Test-Cases/SauceDemo_Test_Cases.csv) / [.xlsx](./02-Test-Cases/SauceDemo_Test_Cases.xlsx) | 36 positive, negative, validation, UI, and edge-case tests across 5 modules |
-| **3. Bug Reports (9)** | [Bug_Reports.md](./03-Bug-Reports/Bug_Reports.md) | Detailed defect reports (`BUG-001` to `BUG-009`) with severity, priority, and screenshots |
-| **4. Test Execution Report** | [Test_Execution_Report.md](./04-Test-Execution-Report/Test_Execution_Report.md) | Module-wise & priority-wise pass/fail metrics and defect traceability |
+| **1. Test Plan** | [Test_Plan.md](./Test-Plan/Test_Plan.md) | Scope, out-of-scope rationale, test strategy, environments, entry/exit criteria, and risks |
+| **2. Test Cases (36)** | [SauceDemo_Test_Cases.csv](./Test-Cases/SauceDemo_Test_Cases.csv) / [.xlsx](./02-Test-Cases/SauceDemo_Test_Cases.xlsx) | 36 positive, negative, validation, UI, and edge-case tests across 5 modules |
+| **3. Bug Reports (9)** | [Bug_Reports.md](./Bug-Reports/Bug_Reports.md) | Detailed defect reports (`BUG-001` to `BUG-009`) with severity, priority, and screenshots |
+| **4. Test Execution Report** | [Test_Execution_Report.md](./Test-Execution-Report/Test_Execution_Report.md) | Module-wise & priority-wise pass/fail metrics and defect traceability |
 | **5. Testing Summary** | Included below | Executive release summary and Go / No-Go recommendation |
 
 ---
