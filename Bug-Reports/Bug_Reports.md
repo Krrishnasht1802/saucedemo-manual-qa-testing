@@ -117,6 +117,7 @@
 * **Actual Result:** The system accepts spaces, symbols, and invalid formats and proceeds directly to `/checkout-step-two.html`.
 * **Screenshot:**
   ![BUG-006 Screenshot](./screenshots/BUG-006.png)
+  ![BUG-006 Screenshot](./screenshots/BUG-006.1.png)
 
 ---
 
